@@ -91,3 +91,13 @@
 1. [\[2018-12-28\] gitlab 安装、配置](./misc/1.md)
 1. [\[2019-01-15\] api 接口管理工具](./misc/2.md)
 1. [\[2021-06-08\] 解决 CocoaPods 命令 pod install 安装 github.com 上的包非常缓慢或者失败](./misc/3.md)
+
+## App MVP 规划
+
+1. [\[2026-05-08\] Daily Fusion App MVP 方案（个人版）](app-mvp-plan.md)
+
+## Daily Fusion Web 原型
+
+- 目录：`daily-fusion-web/`
+- 运行方式：直接用浏览器打开 `daily-fusion-web/index.html`
+- 功能：日期选择、多图上传、前端时间轴展示、融合图预览、标签与总结文案（Mock）

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Fusion MVP</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Daily Fusion · Web MVP</h1>
+      <p class="sub">上传当天图片，生成时间轴与今日总结（前端原型版）</p>
+
+      <section class="card">
+        <h2>1) 选择日期与图片</h2>
+        <div class="row">
+          <input id="entryDate" type="date" />
+          <input id="images" type="file" accept="image/*" multiple />
+        </div>
+        <p class="hint">限制：单图 ≤ 10MB，最多 20 张</p>
+        <button id="generateBtn">生成今日结果</button>
+      </section>
+
+      <section class="card" id="previewSection">
+        <h2>2) 时间轴预览</h2>
+        <div id="timeline" class="timeline"></div>
+      </section>
+
+      <section class="card" id="resultSection">
+        <h2>3) 今日结果</h2>
+        <div id="fusion" class="fusion"></div>
+        <p id="summary"></p>
+        <div id="tags" class="tags"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
